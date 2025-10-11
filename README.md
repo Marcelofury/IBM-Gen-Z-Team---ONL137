@@ -1,6 +1,6 @@
 # AI for Cross-Language Legal Transparency
 
-## IBM Z Datathon 2025 - Team IBM GEN Z
+## IBM Z Datathon 2025 - Team IBMGenZ-ONL137
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
