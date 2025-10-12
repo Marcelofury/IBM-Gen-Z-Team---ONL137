@@ -500,4 +500,4 @@ If you use this work in your research, please cite:
 
 **Making Legal Justice Accessible to All** 🌍
 
-*Built  for IBM Z Datathon 2025*
+*Built with ❤️ for IBM Z Datathon 2025*
