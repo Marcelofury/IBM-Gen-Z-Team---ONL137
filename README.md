@@ -90,11 +90,11 @@
 
 ### Target Audiences
 
-- 🛡️ Refugees and asylum seekers
-- 🌍 Immigrant communities
-- ⚖️ Legal aid organizations
-- 🏘️ Tenants and workers
-- 👥 General public seeking legal information
+-  Refugees and asylum seekers
+-  Immigrant communities
+-  Legal aid organizations
+-  Tenants and workers
+-  General public seeking legal information
 
 ---
 
@@ -448,7 +448,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 -Amardeep Dixit
 -Ayush Sharma
 -Harshita Gupta
-**Contact**: [Your Email]
+
 
 ---
 
@@ -498,6 +498,6 @@ If you use this work in your research, please cite:
 
 ---
 
-**Making Legal Justice Accessible to All** 🌍
+**Making Legal Justice Accessible to All** 
 
-*Built with ❤️ for IBM Z Datathon 2025*
+*Built for IBM Z Datathon 2025*
