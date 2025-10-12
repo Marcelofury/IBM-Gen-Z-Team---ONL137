@@ -72,7 +72,7 @@
 - Preserves legal meaning while improving readability
 - 30+ legal term mappings (e.g., "pursuant to" → "according to")
 
-**⚡ IBM Z LinuxONE Performance**
+**IBM Z LinuxONE Performance**
 - 25,000 translations per second throughput
 - 99.999% uptime (five nines reliability)
 - 100,000 concurrent users supported
@@ -442,12 +442,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Team IBMGenZ-ONL137**
 
--Butera Marcel
--Monali Kullarkar
--Tejaswini Garimella
--Amardeep Dixit
--Ayush Sharma
--Harshita Gupta
+- **Butera Marcel**
+- **Monali Kullarkar**
+- **Tejaswini Garimella**
+- **Amardeep Dixit**
+- **Ayush Sharma**
+- **Harshita Gupta**
 
 
 ---
